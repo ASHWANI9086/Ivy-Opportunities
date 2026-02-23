@@ -1,0 +1,12 @@
+<h1>Your Personalized Feed</h1>
+
+{% for opp in opportunities %}
+    <div>
+        <h3>{{ opp.title }}</h3>
+        <p>{{ opp.description }}</p>
+        <p>{{ opp.domain }}</p>
+        <a href="{{ opp.link }}">Apply</a>
+    </div>
+{% empty %}
+    <p>No opportunities found based on your interests.</p>
+{% endfor %}
